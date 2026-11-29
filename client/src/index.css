@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
+
+  --color-background: #f8fafc;
+  --color-on-background: #0f172a;
+  --color-surface: #ffffff;
+  --color-surface-bright: #ffffff;
+  --color-surface-dim: #e2e8f0;
+  --color-surface-variant: #f1f5f9;
+  --color-surface-tint: #072b5e;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f8fafc;
+  --color-surface-container: #f1f5f9;
+  --color-surface-container-high: #e2e8f0;
+  --color-surface-container-highest: #cbd5e1;
+  --color-on-surface: #0f172a;
+  --color-on-surface-variant: #64748b;
+  --color-inverse-surface: #0f172a;
+  --color-inverse-on-surface: #f8fafc;
+
+  --color-primary: #072b5e;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #0b3c80;
+  --color-on-primary-container: #93b4e8;
+  --color-primary-fixed: #e6eef8;
+  --color-primary-fixed-dim: #b8cde9;
+  --color-on-primary-fixed: #041d42;
+  --color-on-primary-fixed-variant: #0b3c80;
+  --color-inverse-primary: #93b4e8;
+
+  --color-secondary: #ea580c;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fff7ed;
+  --color-on-secondary-container: #c2410c;
+  --color-secondary-fixed: #ffedd5;
+  --color-secondary-fixed-dim: #fb923c;
+  --color-on-secondary-fixed: #7c2d12;
+  --color-on-secondary-fixed-variant: #9a3412;
+
+  --color-tertiary: #00201b;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #003730;
+  --color-on-tertiary-container: #49a797;
+  --color-tertiary-fixed: #97f3e2;
+  --color-tertiary-fixed-dim: #7ad7c6;
+  --color-on-tertiary-fixed: #00201b;
+  --color-on-tertiary-fixed-variant: #005047;
+
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+
+  --color-outline: #64748b;
+  --color-outline-variant: #e2e8f0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+}
+
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  -webkit-font-smoothing: antialiased;
+}
+
+.material-symbols-filled {
+  font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+.progress-ring__circle {
+  transition: stroke-dashoffset 0.35s;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+}
