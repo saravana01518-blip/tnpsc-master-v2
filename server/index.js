@@ -24,6 +24,25 @@ app.use(
 );
 app.use(express.json());
 
+app.get('/', (req, res) => {
+  res.status(200).json({
+    success: true,
+    data: {
+      service: 'TNPSC Master API',
+      status: 'ok',
+      routes: {
+        health: '/api/health',
+        auth: '/api/auth',
+        syllabus: '/api/syllabus',
+        questions: '/api/questions',
+        quiz: '/api/quiz',
+        admin: '/api/admin',
+      },
+    },
+    message: 'TNPSC Master API is running',
+  });
+});
+
 app.use('/api/health', healthRoutes);
 app.use('/api/auth', authRoutes);
 app.use('/api/syllabus', syllabusRoutes);
